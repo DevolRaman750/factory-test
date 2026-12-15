@@ -1,0 +1,5 @@
+checks:
+  - name: tests
+    run: python3 -m unittest -v
+    kind: test
+    timeout: 60
