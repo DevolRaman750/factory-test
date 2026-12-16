@@ -12,5 +12,5 @@ def multiply(a, b):
     return a * b
 
 
-def power(a, b):
+def raise_to(a, b):
     return a ** b
