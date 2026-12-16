@@ -20,3 +20,9 @@ class CalcTest(unittest.TestCase):
         self.assertEqual(calc.multiply(3, 4), 12)
         self.assertEqual(calc.multiply(-2, 5), -10)
         self.assertEqual(calc.multiply(7, 0), 0)
+
+    def test_power(self):
+        self.assertEqual(calc.power(2, 3), 8)
+        self.assertEqual(calc.power(-2, 3), -8)
+        self.assertEqual(calc.power(5, 0), 1)
+        self.assertEqual(calc.power(2, -1), 0.5)
